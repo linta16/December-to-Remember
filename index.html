@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>December to Remember – 2026 Memory &amp; Gratitude Wall</title>
+<style>
+:root{--black:#000;--white:#fff;--purple:#A100FF;--dpurple:#460073;--lpurple:#DCAFFF;--grey:#F1F1F1;--mid:#5a5a5a;--gold:#F5B335;
+ --sans:"Graphik","Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:var(--sans);color:#111;background:var(--white);line-height:1.55}
+h1,h2,h3{margin:0 0 .5em;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+a{color:var(--purple)}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--purple);color:#fff;padding:8px 14px;z-index:99}.skip:focus{left:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:50;background:var(--black);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:18px;min-height:58px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;flex:none}
+.brand .gt{color:var(--purple);font-size:1.9rem;font-weight:800;line-height:1}
+.brand b{display:block;font-size:.7rem;letter-spacing:.14em}
+.brand span{display:block;font-size:.82rem;color:var(--lpurple)}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a,nav button{white-space:nowrap;color:#fff;text-decoration:none;padding:8px 12px;font-size:.9rem;background:none;border:0;cursor:pointer;border-bottom:2px solid transparent}
+nav a:hover,nav button:hover{border-color:var(--purple)}
+.btn{display:inline-block;border:2px solid var(--purple);background:var(--purple);color:#fff;padding:12px 24px;font-weight:700;text-decoration:none;cursor:pointer;min-height:44px}
+.btn:hover{background:#8700d6;border-color:#8700d6}
+.btn.out{background:transparent;border-color:#fff;color:#fff}.btn.out:hover{background:#fff;color:#000}
+.btn.dark{background:#000;border-color:#000}.btn.dark:hover{background:#333}
+.btn.sm{padding:6px 14px;min-height:36px;font-size:.88rem}
+.btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.hero{background:var(--black);color:#fff;position:relative;overflow:hidden;padding:64px 0 52px}
+.hero svg.chev{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:min(46vw,520px);opacity:.95}
+.hero .in{position:relative;max-width:700px}
+.kick{font-size:.76rem;letter-spacing:.16em;font-weight:700;color:var(--lpurple)}
+.camp{display:inline-block;background:var(--purple);padding:4px 14px;font-weight:700;font-size:.85rem;margin:14px 0}
+.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);margin-bottom:.2em}
+.tag{font-size:1.25rem;color:var(--lpurple);margin:0 0 1.2em}
+.hero p.w{max-width:60ch;color:#e8e8e8}.hero p.w strong{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.banner{margin-top:20px;border-left:4px solid var(--gold);background:rgba(255,255,255,.08);padding:10px 16px;max-width:620px}
+.stats{background:var(--dpurple);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:22px;padding-bottom:22px}
+.stats b{display:block;font-size:2.3rem;line-height:1;color:#fff}.stats span{color:var(--lpurple);font-size:.9rem}
+section.blk{padding:46px 0}
+section.blk.alt{background:var(--grey)}
+.blk h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+.blk h2::before{content:">";color:var(--purple);margin-right:10px}
+.lead{color:var(--mid);max-width:70ch;margin:-.2em 0 1.4em}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cc{background:var(--c);color:#2a0a57;border:0;text-align:left;padding:18px;cursor:pointer;display:block;width:100%}
+.cc:hover{box-shadow:inset 0 0 0 3px #000}
+.cc h3{display:flex;gap:8px;align-items:center;font-size:1.1rem;margin:0 0 .3em}
+.cc p{margin:.2em 0;font-size:.9rem}.cc .q{font-weight:700}.cc .ex{font-style:italic;opacity:.8;font-size:.84rem}
+svg.i{width:22px;height:22px;flex:none}
+.grid{columns:3 280px;column-gap:16px}
+.card{break-inside:avoid;margin:0 0 16px;background:var(--c);color:#2a0a57;padding:16px;position:relative;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(0,0,0,.1);padding:3px 11px 3px 8px;font-size:.78rem;font-weight:700;border-radius:99px}
+.card h3{font-size:1.15rem;margin:.55em 0 .3em}
+.card .msg{margin:.2em 0 .6em;white-space:pre-wrap;overflow-wrap:anywhere}
+.card .to{font-weight:700;font-size:.9rem;margin:0}
+.card img.ph{width:100%;display:block;margin:.3em 0 .6em;max-height:340px;object-fit:cover;background:rgba(0,0,0,.08)}
+.card .by{font-weight:700;font-size:.88rem}.card .meta{font-size:.78rem;opacity:.8}
+.card .smp{position:absolute;top:10px;right:10px;background:#000;color:#fff;font-size:.66rem;font-weight:700;padding:2px 7px}
+.card.letter{background:#fff;border:2px dashed #2a0a57;box-shadow:none;padding:14px}
+.card.letter .stamp{position:absolute;right:12px;top:12px;width:42px;height:50px;background:var(--c);border:2px dashed #2a0a57;display:grid;place-items:center}
+.card.letter h3{font-style:italic;padding-right:54px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 20px}
+.fld{background:#fff;border:2px solid #000;padding:9px 12px;min-height:44px;color:#000}
+.pill{border:2px solid #000;background:#fff;padding:7px 16px;cursor:pointer;font-weight:600;min-height:40px}
+.pill[aria-pressed=true]{background:#000;color:#fff}
+.empty{border:2px dashed #aaa;padding:34px;text-align:center;color:var(--mid)}.empty b{display:block;color:#000;font-size:1.25rem}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.fig{border:0;padding:0;background:var(--c);cursor:pointer;text-align:left;color:#2a0a57}
+.fig img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.fig div{padding:10px 12px;font-size:.88rem}.fig b{display:block}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}.letters .card{margin:0}
+dialog{border:0;padding:0;max-width:min(640px,94vw);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+.db{padding:26px;position:relative}.dx{position:absolute;right:6px;top:4px;background:none;border:0;font-size:2rem;cursor:pointer;min-width:44px;min-height:44px}
+footer{background:var(--black);color:#fff;text-align:center;padding:40px 0}
+footer .big{font-size:1.4rem;font-weight:700;max-width:34ch;margin:0 auto .6em}footer .gt{color:var(--purple)}
+footer p{margin:.3em 0;color:#ccc}
+#present{position:fixed;inset:0;z-index:200;background:#000;color:#fff;display:flex;flex-direction:column}#present[hidden]{display:none}
+.stage{flex:1;display:grid;place-items:center;padding:3vw;overflow:auto}
+.slide{width:min(1400px,100%);display:grid;gap:3vw;align-items:center;animation:fi .6s ease}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.slide.ci{grid-template-columns:1fr}.slide.ci.hp{grid-template-columns:1.1fr .9fr}
+.slide .pc{background:var(--c);color:#2a0a57;padding:clamp(24px,4vw,56px)}
+.slide .pc h2{font-size:clamp(1.8rem,4vw,3.4rem);margin:.3em 0}
+.slide .pc p.m{font-size:clamp(1.15rem,2.3vw,2rem);white-space:pre-wrap;margin:.2em 0 .8em}
+.slide .pc .who{font-size:clamp(1rem,1.7vw,1.5rem);font-weight:700;margin:.2em 0}
+.slide .pc .chip{font-size:clamp(.9rem,1.4vw,1.2rem)}
+.slide img{width:100%;max-height:70vh;object-fit:cover}
+.slide.tx{text-align:center;justify-items:center}.slide.tx h1{font-size:clamp(2.2rem,5.6vw,4.8rem);max-width:20ch}
+.slide.tx .gt{color:var(--purple)}.slide.tx p{font-size:clamp(1.2rem,2.4vw,2rem);color:var(--lpurple);margin:0}
+.pctl{display:flex;justify-content:center;gap:10px;padding:12px;background:#111;flex-wrap:wrap;align-items:center}
+.pctl .n{min-width:70px;text-align:center;color:var(--lpurple)}
+#adminView{padding:30px 0 60px}#adminView h1{font-size:1.8rem}#adminView h2{font-size:1.15rem;margin:1.6em 0 .4em}#adminView h2::before{content:">";color:var(--purple);margin-right:8px}
+.note{background:var(--grey);border-left:4px solid var(--purple);padding:10px 14px;margin:10px 0}.warn{background:#fff3d6;border-left:4px solid var(--gold);padding:10px 14px;margin:10px 0}.err{background:#ffe0e0;border-left:4px solid #c00;padding:10px 14px;margin:10px 0}
+.drop{border:3px dashed var(--purple);padding:26px;text-align:center;background:#fbf6ff;cursor:pointer}.drop.over{background:#efdcff}
+#adminView label.l{display:block;font-weight:700;margin:12px 0 4px}#adminView input[type=text],#adminView input[type=date]{width:100%;padding:9px 11px;border:2px solid #000;font:inherit}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+#adminView table{border-collapse:collapse;width:100%;font-size:.9rem}#adminView td,#adminView th{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
+@media (max-width:640px){.row3{grid-template-columns:1fr}}
+@media (max-width:820px){.cats{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}.hero svg.chev{opacity:.25}.slide.ci.hp{grid-template-columns:1fr}.brand span{display:none}}
+@media (max-width:540px){.cats{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.slide{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#wall">Skip to the wall</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Accenture Products and Platforms, Experience 10/10"><span class="gt" aria-hidden="true">&gt;</span><div><b>ACCENTURE PRODUCTS &amp; PLATFORMS</b><span>Experience 10/10</span></div></a>
+  <nav aria-label="Main"><a href="#wall">The Wall</a><a href="#pictures">Pictures</a><a href="#locations">Locations</a><a href="#letters">Letters to 2027</a><button id="nSurprise">Surprise Me</button><button id="nPresent">Gratitude Unwrapped</button><a href="#admin" id="nAdmin" hidden="" title="Admin team only" aria-label="Admin, for the Admin team only" style="color:var(--lpurple)">Admin ›</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><svg class="chev" viewBox="0 0 100 100" aria-hidden="true"><polyline points="22,6 72,50 22,94" fill="none" stroke="#A100FF" stroke-width="15" stroke-linejoin="miter"></polyline></svg>
+ <div class="wrap"><div class="in">
+  <div class="kick">ACCENTURE PRODUCTS &amp; PLATFORMS</div>
+  <span class="camp">December to Remember</span>
+  <h1>2026 Memory &amp; Gratitude Wall</h1>
+  <p class="tag">Our People. Our Moments. Our Memories.</p>
+  <p class="w"><strong>Every year is made memorable by the people we meet, the moments we share and the experiences that shape us.</strong></p>
+  <p class="w">As we wrap up 2026, let’s take a moment to celebrate our journey together. Appreciate someone who made a difference, revisit your favourite memories, celebrate your achievements and share your hopes for the year ahead.</p>
+  <p class="w"><strong>Let's make this a December to Remember!</strong></p>
+  <div class="cta"><a class="btn" id="addBtn" href="#" target="_blank" rel="noopener">+ Add Your Memory</a><a class="btn out" href="#wall">Explore the Wall</a></div>
+  <div class="banner" id="banner" role="status"></div>
+ </div></div></section>
+<div class="stats"><div class="wrap" id="stats" aria-label="Engagement statistics"></div></div>
+
+<section class="blk" id="cats"><div class="wrap"><h2>Six ways to share</h2><p class="lead">Pick a category to see its memories, or add your own. There is no limit on how many you can share.</p><div class="cats" id="catGrid"></div></div></section>
+
+<section class="blk alt" id="spot"><div class="wrap"><div class="bar" style="justify-content:space-between;margin:0"><h2 style="margin:0">Memory Spotlight</h2><div><button class="btn dark sm" id="spPrev" aria-label="Previous spotlight memory">‹ Previous</button> <button class="btn dark sm" id="spNext" aria-label="Next spotlight memory">Next ›</button></div></div><p class="lead">A rotating mix from different categories, DUs and locations.</p><div id="spBox" style="max-width:560px" aria-live="polite"></div><div id="motd"></div></div></section>
+
+<section class="blk" id="wall"><div class="wrap"><h2>The Memory &amp; Gratitude Wall</h2><p class="lead">Every card is a moment a colleague chose to share.</p>
+ <div class="bar" role="search"><label class="sr" for="q">Search memories, colleagues or teams</label><input id="q" class="fld" type="search" placeholder="Search memories, colleagues, teams…" style="flex:1;min-width:200px">
+  <button class="pill" data-m="all" aria-pressed="true">All Memories</button><button class="pill" data-m="latest" aria-pressed="false">Latest</button><button class="pill" data-m="photo" aria-pressed="false">Photo Memories</button></div>
+ <div class="bar"><label class="sr" for="fc">Category</label><select id="fc" class="fld"></select><label class="sr" for="fd">Delivery Unit</label><select id="fd" class="fld"></select><label class="sr" for="fl">Location</label><select id="fl" class="fld"></select><button class="pill" id="clr">Clear filters</button><span id="cnt" aria-live="polite" style="color:var(--mid)"></span></div>
+ <div id="gridBox"></div></div></section>
+
+<section class="blk alt" id="pictures"><div class="wrap"><h2>2026 in Pictures</h2><p class="lead">Photographs and the stories behind them.</p><div id="galBox"></div></div></section>
+<section class="blk" id="locations"><div class="wrap"><h2>APP Across Locations</h2><p class="lead">Step outside your own team. Pick a place to read its memories.</p><div class="bar" id="locBox" role="group" aria-label="Locations"></div></div></section>
+<section class="blk alt" id="letters"><div class="wrap"><h2>A Letter to 2027</h2><p class="lead">Wishes and hopes for the year ahead.</p><div id="letBox"></div></div></section>
+</main>
+<section id="adminView" hidden=""><div class="wrap">
+<h1 title="Admin team only">Admin: refresh the wall <span title="Admin team only" style="font-size:.5em;vertical-align:middle;background:#000;color:#fff;padding:3px 10px;font-weight:700;letter-spacing:.06em">ADMIN TEAM ONLY</span></h1>
+<p>This tab only reformats files on your own computer. Nothing is uploaded. Anyone who can only <em>read</em> the file in SharePoint cannot replace it, so keep <strong>Edit</strong> permission for your team.</p>
+<div class="note"><strong>Before you start:</strong> in Microsoft Forms choose <em>Open in Excel</em>. Every row will be published. To hold some back, add a column called <strong>Status</strong> and type <strong>Approved</strong> only on the rows that may go on the wall. Optional columns: <strong>Featured</strong> (Yes), <strong>Unwrapped</strong> (1, 2, 3… presentation order) and <strong>Day</strong> (e.g. 2026-12-17, for Memory of the Day).</div>
+<h2>1. Excel or CSV file</h2>
+<div class="drop" id="dropX" tabindex="0" role="button" aria-label="Choose the Excel or CSV file">Drop the Excel (.xlsx) or CSV file here, or click to choose<input id="fileX" type="file" accept=".xlsx,.csv" hidden=""></div>
+<h2>2. Photos (optional)</h2>
+<div class="drop" id="dropP" tabindex="0" role="button" aria-label="Choose photos">Drop the approved photos here, or click to choose (you can select many).<br>Photos already on the wall are kept, so add only new ones.<input id="fileP" type="file" accept="image/*" multiple="" hidden=""></div>
+<div id="amsg" role="status"></div>
+<h2>3. Settings</h2>
+<label class="l" for="afu">Microsoft Forms link (for the “Add Your Memory” button)</label><input id="afu" type="text" placeholder="https://forms.office.com/...">
+<div class="row3"><div><label class="l" for="ad1">Wall opens</label><input id="ad1" type="date"></div><div><label class="l" for="ad2">New contributions close</label><input id="ad2" type="date"></div><div><label class="l" for="ad3">Gratitude Unwrapped date</label><input id="ad3" type="date"></div></div>
+<h2>4. Check and download</h2>
+<div id="asum"><p>Choose the Excel file to see a summary.</p></div>
+<p><button class="btn" id="adl">Download updated index.html</button> <button class="btn" id="apv" style="background:#fff;color:var(--purple)">Preview in a new tab (nothing is saved)</button></p><p class="note" id="adlnote">No Excel file chosen: this will save your settings (such as the Forms link and dates) and keep the memories already on the wall.</p>
+<p>Upload the downloaded file to SharePoint over the old <strong>index.html</strong>. <a href="#wall">Back to the wall</a></p>
+</div></section>
+<footer><div class="wrap"><p class="big"><span class="gt">&gt;</span> Every memory matters. Every person makes a difference. Together, we make APP.</p><p>Warm regards,<br><strong style="color:#fff">APP Experience 10/10 Team</strong></p><p>One APP. Many People. Countless Memories. · December to Remember – 2026.</p></div></footer>
+
+<dialog id="dlg" aria-label="Memory"><div class="db"><button class="dx" id="dx" aria-label="Close">×</button><div id="dbody"></div></div></dialog>
+<div id="present" hidden="" role="dialog" aria-label="Gratitude Unwrapped presentation"></div>
+<script id="wall-data" type="application/json">
+{"config":{"formUrl":"https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OT154DkJbUmxKRmO3ZFv63L5KZh44WJJpOhWygTCai5URUc0SlA0VFVSNVEwS0lMVjYwME9NWkpDMS4u","openAt":"2026-12-07","closeAt":"2026-12-23","unwrappedAt":"2026-12-17","showSamples":false},"items":[{"id":"f1","cat":"next","title":"Test","msg":"Test","date":"2026-12-07","name":"Natraj, Pavan Kumar","du":"Test","loc":"ID","alt":"Test"},{"id":"f2","cat":"light","title":"APP Leads Offsite","msg":"Chance to interact with other leads outside of work","date":"2026-12-07","name":"Sebastian, Linta","du":"NA","loc":"Bangalore","alt":"Pondy"}]}
+</script>
+<script>
+(() => {
+'use strict';
+const SRC='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const low=s=>String(s||'').trim().toLowerCase();
+const fmt=d=>{try{return new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}catch(e){return''}};
+const fmtD=d=>{try{return new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const seed=Number(today().replace(/-/g,''));
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuf(arr,s){const a=arr.slice(),r=rng(s);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const IC={heart:'<path d="M12 21s-7-4.5-9.3-9A5.3 5.3 0 0 1 12 6.6 5.3 5.3 0 0 1 21.3 12C19 16.5 12 21 12 21z"/>',trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/>',camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',smile:'<circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2.5 4 2.5S16 14 16 14M9 9.5h.01M15 9.5h.01"/>',bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'};
+const icon=k=>`<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+const CATS=[
+{key:'diff',name:'You Made a Difference',color:'#F5B335',icon:'heart',prompt:'Who made your 2026 better, and how?',example:'Thank you for always stepping in when I needed support and making even the toughest days easier.'},
+{key:'high',name:'My 2026 Highlight',color:'#D9C2F5',icon:'trophy',prompt:'What is your proudest moment of 2026?',example:'Successfully delivering my first major product release with an incredible team.'},
+{key:'moment',name:'A Moment to Remember',color:'#BDEBD2',icon:'camera',prompt:'Which moment from 2026 would you love to relive?',example:'Our team outing, where we laughed more than we had in months!'},
+{key:'light',name:'The Lighter Side of 2026',color:'#FFC7DB',icon:'smile',prompt:'What made you laugh the most in 2026?',example:'The five-minute meeting that somehow became a one-hour discussion!'},
+{key:'learn',name:'One Thing 2026 Taught Me',color:'#BCDFFA',icon:'bulb',prompt:'What is one lesson from 2026 that you will carry forward?',example:'Asking for help is a strength, not a weakness.'},
+{key:'next',name:'Dear 2027...',color:'#FFD0A8',icon:'star',prompt:'What is your wish for yourself, your team or APP in 2027?',example:'More collaboration, new opportunities and many more shared successes.'}];
+const cat=k=>CATS.find(c=>c.key===k)||CATS[0];
+let D0={};try{D0=JSON.parse(document.getElementById('wall-data').textContent||'{}')}catch(e){}
+const CFG=Object.assign({formUrl:'',openAt:'2026-12-10',closeAt:'2026-12-23',unwrappedAt:'2026-12-17',showSamples:false},D0.config||{});
+const ALL=(Array.isArray(D0.items)?D0.items:[]).filter(r=>r&&r.cat&&r.title&&(CFG.showSamples||!r.sample)).map(r=>r.anon?{...r,name:'',du:'',loc:'',to:r.to||''}:r)
+  .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+const photo=p=>{p=String(p||'');return p.startsWith('data:image/')?p:''};
+document.addEventListener('error',e=>{if(e.target&&e.target.tagName==='IMG')e.target.style.display='none'},true);
+const nm=r=>r.anon?'Anonymous':(r.name||'A colleague');
+
+function card(r){const c=cat(r.cat),ph=photo(r.photo),meta=[r.anon?'':r.du,r.anon?'':r.loc,r.date?fmt(r.date):''].filter(Boolean).map(esc).join(' · ');
+ const inner=`<span class="chip">${icon(c.icon)}${esc(c.name)}</span>${r.sample?'<span class="smp">SAMPLE</span>':''}<h3>${esc(r.title)}</h3>${r.to?`<p class="to">For: ${esc(r.to)}</p>`:''}<p class="msg">${esc(r.msg)}</p>${ph?`<img class="ph" src="${esc(ph)}" alt="${esc(r.alt||'Photo shared with “'+r.title+'”')}" loading="lazy">`:''}<div><span class="by">${esc(nm(r))}</span><br><span class="meta">${meta}</span></div>`;
+ return r.cat==='next'?`<article class="card letter" style="--c:${c.color}"><span class="stamp" aria-hidden="true">${icon('star')}</span>${inner}</article>`:`<article class="card" style="--c:${c.color}">${inner}</article>`}
+const empty=(t,s)=>`<div class="empty"><b>${t}</b>${s}</div>`;
+
+/* header, banner, stats */
+function phase(){const t=today();return t<CFG.openAt?'before':t>CFG.closeAt?'closed':'open'}
+const add=$('#addBtn');
+if(CFG.formUrl){add.href=CFG.formUrl}else{add.setAttribute('aria-disabled','true');add.title='The form link has not been set yet';const h=document.createElement('p');h.style.cssText='color:#DCAFFF;font-size:.85rem;margin:10px 0 0';h.textContent='The Forms link has not been added yet. The Admin team can add it in the Admin tab.';add.parentNode.after(h)}
+if(phase()==='closed')add.hidden=true;
+$('#banner').textContent=phase()==='open'?`Open for contributions until ${fmtD(CFG.closeAt)}.`:phase()==='before'?`The wall opens on ${fmtD(CFG.openAt)}.`:'The celebration has wrapped up. The wall is now read-only: enjoy every memory.';
+const real=ALL.filter(r=>!r.sample);
+const people=new Set(real.map(r=>r.anon?'a:'+r.id:'n:'+low(r.name))),locs=new Set(real.filter(r=>!r.anon&&r.loc).map(r=>low(r.loc)));
+$('#stats').innerHTML=[[real.length,'Memories shared'],[real.filter(r=>r.cat==='diff').length,'Appreciation messages'],[people.size,'Unique contributors'],[locs.size,'Locations represented']].map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+
+/* categories */
+$('#catGrid').innerHTML=CATS.map(c=>`<button class="cc" style="--c:${c.color}" data-cat="${c.key}"><h3>${icon(c.icon)}${esc(c.name)}</h3><p class="q">${esc(c.prompt)}</p><p class="ex">“${esc(c.example)}”</p></button>`).join('');
+$('#catGrid').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;F.cat=b.dataset.cat;$('#fc').value=F.cat;limit=24;renderWall();$('#wall').scrollIntoView()});
+
+/* spotlight */
+function diverse(list,n,s){const by={};shuf(list,s).forEach(r=>(by[r.cat]=by[r.cat]||[]).push(r));const out=[],sd=new Set(),sl=new Set();let more=true;
+ while(out.length<n&&more){more=false;for(const c of CATS){const a=by[c.key];if(a&&a.length){more=true;let i=a.findIndex(r=>!(r.loc&&sl.has(low(r.loc)))&&!(r.du&&sd.has(low(r.du))));if(i<0)i=0;const r=a.splice(i,1)[0];out.push(r);if(r.loc)sl.add(low(r.loc));if(r.du)sd.add(low(r.du));if(out.length>=n)break}}}return out}
+const featured=ALL.filter(r=>r.featured);const spot=featured.length?featured:diverse(ALL,6,seed);let si=0,st;
+function paintSpot(){$('#spBox').innerHTML=spot.length?card(spot[si%spot.length]):empty('The wall is waiting for its first memory','Be the one to start the story.');$('#spPrev').hidden=$('#spNext').hidden=spot.length<2}
+$('#spNext').onclick=()=>{si++;paintSpot()};$('#spPrev').onclick=()=>{si=(si+spot.length-1)%spot.length;paintSpot()};
+paintSpot();if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&spot.length>1)st=setInterval(()=>{si++;paintSpot()},12000);
+const md=ALL.find(r=>r.day===today());if(md)$('#motd').innerHTML=`<h3 style="margin-top:28px">Memory of the Day</h3><div style="max-width:560px">${card(md)}</div>`;
+
+/* wall */
+const F={q:'',mode:'all',cat:'',du:'',loc:''};let limit=24;
+const uniq=f=>{const m=new Map();ALL.filter(r=>!r.anon).forEach(r=>{const v=String(r[f]||'').trim();if(v&&!m.has(low(v)))m.set(low(v),v)});return[...m.values()].sort((a,b)=>a.localeCompare(b))};
+$('#fc').innerHTML='<option value="">All categories</option>'+CATS.map(c=>`<option value="${c.key}">${esc(c.name)}</option>`).join('');
+$('#fd').innerHTML='<option value="">All DUs</option>'+uniq('du').map(v=>`<option>${esc(v)}</option>`).join('');
+$('#fl').innerHTML='<option value="">All locations</option>'+uniq('loc').map(v=>`<option>${esc(v)}</option>`).join('');
+function filtered(){const q=low(F.q);const l=ALL.filter(r=>(!F.cat||r.cat===F.cat)&&(!F.du||low(r.du)===low(F.du))&&(!F.loc||low(r.loc)===low(F.loc))&&(F.mode!=='photo'||photo(r.photo))&&(!q||[r.title,r.msg,r.to,nm(r),r.du,r.loc,cat(r.cat).name].some(v=>low(v).includes(q))));return F.mode==='latest'?l:shuf(l,seed+7)}
+function renderWall(){const l=filtered(),sh=l.slice(0,limit);$('#cnt').textContent=l.length+(l.length===1?' memory':' memories');
+ $('#gridBox').innerHTML=!l.length?(ALL.length?empty('No memories match yet','Try clearing a filter.'):empty('The wall is waiting for its first memory','Check back soon, or add yours with the button at the top.')):`<div class="grid">${sh.map(card).join('')}</div>${l.length>sh.length?`<p style="text-align:center"><button class="btn dark" id="more">Show more (${l.length-sh.length} left)</button></p>`:''}`;
+ const m=$('#more');if(m)m.onclick=()=>{limit+=24;renderWall()}}
+$('#q').oninput=e=>{F.q=e.target.value;limit=24;renderWall()};
+$('#fc').onchange=e=>{F.cat=e.target.value;limit=24;renderWall()};$('#fd').onchange=e=>{F.du=e.target.value;limit=24;renderWall()};$('#fl').onchange=e=>{F.loc=e.target.value;limit=24;renderWall()};
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{F.mode=b.dataset.m;document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));limit=24;renderWall()});
+$('#clr').onclick=()=>{Object.assign(F,{q:'',mode:'all',cat:'',du:'',loc:''});$('#q').value='';$('#fc').value=$('#fd').value=$('#fl').value='';document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m==='all'));limit=24;renderWall()};
+renderWall();
+
+/* pictures, locations, letters */
+const pics=ALL.filter(r=>photo(r.photo));
+$('#galBox').innerHTML=pics.length?`<div class="gal">${pics.map(r=>`<button class="fig" style="--c:${cat(r.cat).color}" data-id="${esc(r.id)}"><img src="${esc(photo(r.photo))}" alt="${esc(r.alt||r.title)}" loading="lazy"><div><b>${esc(r.title)}</b>${esc(nm(r))}</div></button>`).join('')}</div>`:empty('No photographs yet','Photos appear here once they are approved.');
+$('#galBox').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(!b)return;const r=ALL.find(x=>x.id===b.dataset.id);if(r)openDlg(card(r))});
+const L=uniq('loc');
+$('#locBox').innerHTML=L.length?L.map(l=>`<button class="pill" data-l="${esc(l)}">${esc(l)} (${ALL.filter(r=>!r.anon&&low(r.loc)===low(l)).length})</button>`).join(''):empty('No locations yet','Locations appear as colleagues share where they work.');
+$('#locBox').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;F.loc=b.dataset.l;$('#fl').value=F.loc;limit=24;renderWall();$('#wall').scrollIntoView()});
+const lets=ALL.filter(r=>r.cat==='next');
+$('#letBox').innerHTML=lets.length?`<div class="letters">${lets.slice(0,12).map(card).join('')}</div>`:empty('No letters yet','Wishes for 2027 will appear here as postcards.');
+
+/* dialog + surprise */
+const dlg=$('#dlg');function openDlg(h){$('#dbody').innerHTML=h;if(!dlg.open)dlg.showModal()}
+$('#dx').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function surprise(){if(!ALL.length){openDlg(empty('Nothing to discover yet','Check back soon.'));return}const r=ALL[Math.floor(Math.random()*ALL.length)];openDlg(`<h2>Surprise!</h2>${card(r)}<button class="btn" id="again">Another one</button>`);$('#again').onclick=surprise}
+$('#nSurprise').onclick=surprise;
+
+/* Gratitude Unwrapped */
+const P={i:0,play:true,t:null,slides:[]};
+function slides(){let l=ALL.filter(r=>r.unwrapped).sort((a,b)=>a.unwrapped-b.unwrapped);if(!l.length){const base=ALL.filter(r=>!r.sample);l=diverse(base.length?base:ALL,12,seed)}return[{t:'o'},...l.map(r=>({t:'i',r})),{t:'c'}]}
+function slideHTML(s){if(s.t==='o')return`<div class="slide tx"><p>ACCENTURE PRODUCTS &amp; PLATFORMS · EXPERIENCE 10/10</p><h1><span class="gt">&gt;</span> Gratitude Unwrapped</h1><p>Celebrating the People and Moments That Made Our 2026</p></div>`;
+ if(s.t==='c')return`<div class="slide tx"><h1><span class="gt">&gt;</span> Every memory matters. Every person makes a difference. Together, we make APP.</h1><p>December to Remember – 2026</p></div>`;
+ const r=s.r,c=cat(r.cat),ph=photo(r.photo),who=[nm(r),r.anon?'':r.du,r.anon?'':r.loc].filter(Boolean).map(esc).join(' · ');
+ return`<div class="slide ci ${ph?'hp':''}"><div class="pc" style="--c:${c.color}"><span class="chip">${icon(c.icon)}${esc(c.name)}</span><h2>${esc(r.title)}</h2>${r.to?`<p class="who">For: ${esc(r.to)}</p>`:''}<p class="m">${esc(r.msg)}</p><p class="who">${who}</p></div>${ph?`<img src="${esc(ph)}" alt="${esc(r.alt||r.title)}">`:''}</div>`}
+function paintP(){$('#present').innerHTML=`<div class="stage" aria-live="polite">${slideHTML(P.slides[P.i])}</div><div class="pctl"><button class="btn out sm" data-p="prev" aria-label="Previous">‹ Previous</button><button class="btn sm" data-p="play">${P.play?'Pause':'Play'}</button><button class="btn out sm" data-p="next" aria-label="Next">Next ›</button><span class="n">${P.i+1} / ${P.slides.length}</span><button class="btn out sm" data-p="fs">Full screen</button><button class="btn out sm" data-p="exit">Exit</button></div>`}
+function tick(){clearInterval(P.t);if(P.play)P.t=setInterval(()=>{if(P.i<P.slides.length-1){P.i++;paintP()}else{P.play=false;clearInterval(P.t);paintP()}},10000)}
+function go(d){P.i=Math.max(0,Math.min(P.slides.length-1,P.i+d));paintP();tick()}
+function startP(){P.slides=slides();P.i=0;P.play=true;$('#present').hidden=false;document.body.style.overflow='hidden';paintP();tick();$('#present [data-p=play]').focus()}
+function stopP(){clearInterval(P.t);$('#present').hidden=true;document.body.style.overflow='';if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
+$('#nPresent').onclick=startP;
+$('#present').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const a=b.dataset.p;if(a==='prev')go(-1);else if(a==='next')go(1);else if(a==='play'){P.play=!P.play;paintP();tick()}else if(a==='exit')stopP();else if(a==='fs'){const el=$('#present');if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{})}});
+document.addEventListener('keydown',e=>{if($('#present').hidden)return;if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key===' '&&!/BUTTON/.test(e.target.tagName)){e.preventDefault();P.play=!P.play;paintP();tick()}else if(e.key==='Escape')stopP()});
+
+/* ---------- admin: rebuild this page with new data ---------- */
+function route(){const a=location.hash==='#admin';$('#adminView').hidden=!a;$('main').hidden=a;$('#nAdmin').hidden=!a;if(a)window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+const A={grid:null,fname:'',photos:[],res:null,items:null,busy:0};
+$('#afu').value=CFG.formUrl||'';$('#ad1').value=CFG.openAt;$('#ad2').value=CFG.closeAt;$('#ad3').value=CFG.unwrappedAt;
+async function unzip(buf){const dv=new DataView(buf),u8=new Uint8Array(buf);let e=u8.length-22;while(e>=0&&dv.getUint32(e,true)!==0x06054b50)e--;if(e<0)throw new Error('Not a valid .xlsx file.');
+ const n=dv.getUint16(e+10,true);let p=dv.getUint32(e+16,true);const files={};
+ for(let i=0;i<n;i++){if(dv.getUint32(p,true)!==0x02014b50)throw new Error('Corrupt .xlsx file.');const method=dv.getUint16(p+10,true),cs=dv.getUint32(p+20,true),nl=dv.getUint16(p+28,true),el=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lho=dv.getUint32(p+42,true);files[new TextDecoder().decode(u8.subarray(p+46,p+46+nl))]={method,cs,lho};p+=46+nl+el+cl}
+ const rd=async name=>{const f=files[name];if(!f)return null;const l=f.lho,nl=dv.getUint16(l+26,true),el=dv.getUint16(l+28,true);const d=u8.subarray(l+30+nl+el,l+30+nl+el+f.cs);if(f.method===0)return new TextDecoder().decode(d);return await new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text()};rd.names=Object.keys(files);return rd}
+const colIdx=r=>{let n=0;for(const ch of r.replace(/[0-9]/g,''))n=n*26+ch.charCodeAt(0)-64;return n-1};
+async function readXlsx(buf){const rd=await unzip(buf),dp=new DOMParser(),ss=[];const sx=await rd('xl/sharedStrings.xml');
+ if(sx)dp.parseFromString(sx,'application/xml').querySelectorAll('si').forEach(si=>{let t='';si.querySelectorAll('t').forEach(x=>{if(!x.closest('rPh'))t+=x.textContent||''});ss.push(t)});
+ let path=null;try{const wb=dp.parseFromString(await rd('xl/workbook.xml'),'application/xml'),sh1=wb.querySelector('sheets > sheet'),rid=sh1&&(sh1.getAttribute('r:id')||sh1.getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships','id'));
+  if(rid){const rels=dp.parseFromString(await rd('xl/_rels/workbook.xml.rels'),'application/xml');for(const r of rels.querySelectorAll('Relationship')){if(r.getAttribute('Id')===rid){let t=r.getAttribute('Target')||'';path=t.startsWith('/')?t.slice(1):'xl/'+t.replace(/^\.\//,'');}}}}catch(e){}
+ let sh=path?await rd(path):null;if(!sh)sh=await rd('xl/worksheets/sheet1.xml');
+ if(!sh){const alt=rd.names.filter(n=>/^xl\/worksheets\/[^/]+\.xml$/.test(n)).sort()[0];if(alt)sh=await rd(alt)}
+ if(!sh)throw new Error('Could not find the first worksheet.');const out=[];
+ dp.parseFromString(sh,'application/xml').querySelectorAll('sheetData > row').forEach(r=>{const row=[];r.querySelectorAll(':scope > c').forEach(c=>{const t=c.getAttribute('t'),v=c.querySelector('v'),vt=v?(v.textContent||''):'';let val='';
+   if(t==='s')val=ss[+vt]||'';else if(t==='inlineStr')val=[...c.querySelectorAll('t')].map(x=>x.textContent||'').join('');else val=vt;
+   const ref=c.getAttribute('r');if(ref)row[colIdx(ref)]=val;else row.push(val)});out.push(row)});return out}
+function readCsv(text){text=text.replace(/^\ufeff/,'');const out=[];let row=[],f='',q=false;for(let i=0;i<text.length;i++){const c=text[i];if(q){if(c==='"'){if(text[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n')i++;row.push(f);out.push(row);row=[];f=''}else f+=c}if(f||row.length){row.push(f);out.push(row)}return out}
+const CATMAP=[['difference','diff'],['highlight','high'],['moment','moment'],['lighter','light'],['taught','learn'],['2027','next']];
+const clean=(s,n)=>String(s||'').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u2028\u2029]/g,' ').trim().slice(0,n);
+function iso(v){v=String(v||'').trim();if(/^\d+(\.\d+)?$/.test(v)&&+v>30000&&+v<80000)return new Date(Math.round((+v-25569)*864e5)).toISOString().slice(0,10);const d=new Date(v);return isNaN(d)?'':d.toISOString().slice(0,10)}
+function photoName(cell){let v=String(cell||'').trim();if(!v)return'';let names=[];if(v[0]==='['||v[0]==='{'){try{const j=JSON.parse(v);(Array.isArray(j)?j:[j]).forEach(x=>names.push(x.name||(x.link||'').split('/').pop()))}catch(e){}}
+ if(!names.length)names=v.split(/[;\n]+/).map(x=>x.trim()).filter(Boolean).map(x=>x.split('?')[0].split('/').pop());let n=names[0]||'';try{n=decodeURIComponent(n)}catch(e){}return n.trim()}
+function convert(grid){const hdr=(grid[0]||[]).map(h=>low(h)),find=(...k)=>hdr.findIndex(h=>k.some(x=>h===x||(x.length>4&&h.includes(x))));
+ const C={id:hdr.indexOf('id'),time:find('completion time'),name:hdr.findIndex(h=>h==='name'||h==='full name'),cat:find('category'),title:find('title'),msg:find('message'),to:find('person or team'),du:find('delivery unit'),loc:find('work location'),photo:find('photograph','upload'),alt:find('photo description'),perm:find('permission'),anon:find('anonym'),status:hdr.indexOf('status'),feat:hdr.indexOf('featured'),unw:hdr.indexOf('unwrapped'),day:find('day')};
+ const res={items:[],pn:{},skipped:{status:0,incomplete:0},missing:['cat','title','msg'].filter(k=>C[k]<0),noStatus:C.status<0,rows:Math.max(0,grid.length-1)};if(res.missing.length)return res;
+ const used=new Set();grid.slice(1).forEach((r,ri)=>{if(!r||!r.some(x=>String(x||'').trim()))return;const g=i=>i>=0?String(r[i]??'').trim():'';
+  if(!res.noStatus&&low(g(C.status))!=='approved'){res.skipped.status++;return}
+  const cl=low(g(C.cat)),cat=(CATMAP.find(([k])=>cl.includes(k))||[])[1],title=clean(g(C.title),60),msg=clean(g(C.msg),500);if(!cat||!title||!msg){res.skipped.incomplete++;return}
+  const anon=low(g(C.anon)).startsWith('yes');let id='f'+(g(C.id)||ri+2);while(used.has(id))id+='x';used.add(id);
+  const it={id,cat,title,msg,date:iso(g(C.time))};if(anon)it.anon=true;else{it.name=clean(g(C.name),80);it.du=clean(g(C.du),60);it.loc=clean(g(C.loc),60)}
+  if(cat==='diff'&&g(C.to))it.to=clean(g(C.to),80);
+  const pn=photoName(g(C.photo)),perm=C.perm<0||low(g(C.perm)).startsWith('yes');if(pn&&perm){res.pn[id]=pn;it.alt=clean(g(C.alt),140)}
+  if(low(g(C.feat)).startsWith('y'))it.featured=true;if(+g(C.unw)>0)it.unwrapped=+g(C.unw);const d=iso(g(C.day));if(d)it.day=d;res.items.push(it)});return res}
+const nrm=s=>low(s).replace(/[^a-z0-9]/g,'');
+function findFile(pn){const n=nrm(pn);let f=A.photos.find(x=>x.name===pn)||A.photos.find(x=>nrm(x.name)===n);if(f)return f;return A.photos.find(x=>{const m=nrm(x.name);return m.length>4&&n.length>4&&(m.endsWith(n)||n.endsWith(m))})}
+async function shrink(file){const bmp=await createImageBitmap(file),sc=Math.min(1,1280/Math.max(bmp.width,bmp.height)),cv=document.createElement('canvas');cv.width=Math.round(bmp.width*sc);cv.height=Math.round(bmp.height*sc);cv.getContext('2d').drawImage(bmp,0,0,cv.width,cv.height);return cv.toDataURL('image/jpeg',.8)}
+const js=o=>JSON.stringify(o).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');
+const aesc=esc;
+async function prepare(){
+  const sum=$('#asum'),btn=$('#adl');A.items=null;$('#adlnote').hidden=!!A.grid;if(!A.grid){sum.innerHTML='<p>Choose the Excel file to see a summary.</p>';return}
+  btn.disabled=true;
+  const res=convert(A.grid);
+  if(res.missing.length){sum.innerHTML=`<div class="err">Could not find the column(s): ${res.missing.map(m=>({cat:'Category',title:'Memory or appreciation title',msg:'Message'}[m])).join(', ')}. Check this is the Forms export for your form.</div>`;$('#adl').disabled=true;return}
+  const mySeq=++A.busy;sum.innerHTML='<p>Processing photos…</p>';
+  const old={};(D0.items||[]).forEach(i=>{if(i.photo)old[i.id]=i.photo});const miss=[],bad=[];let np=0,kept=0;
+  for(const it of res.items){const pn=res.pn[it.id];if(!pn)continue;const f=findFile(pn);
+    if(f){try{it.photo=await shrink(f.file);np++;continue}catch(e){bad.push(pn)}}
+    if(old[it.id]){it.photo=old[it.id];kept++}else miss.push(pn)}
+  if(mySeq!==A.busy)return;A.items=res.items;A.res=res;
+  const anon=res.items.filter(i=>i.anon).length,size=Math.round(res.items.reduce((n,i)=>n+(i.photo?i.photo.length:0),0)/1048576*10)/10;
+  sum.innerHTML=`<table><tr><th>Rows in file</th><td>${res.rows}</td></tr><tr><th>${res.noStatus?'Published (all rows)':'Approved and published'}</th><td><strong>${res.items.length}</strong></td></tr><tr><th>Not approved (skipped)</th><td>${res.skipped.status}</td></tr><tr><th>Approved but incomplete (skipped)</th><td>${res.skipped.incomplete}</td></tr><tr><th>Anonymous (name, DU and location removed)</th><td>${anon}</td></tr><tr><th>Photos newly added / kept from before</th><td>${np} / ${kept}</td></tr><tr><th>Photo data in the page</th><td>${size} MB</td></tr></table>
+  ${res.noStatus?'<div class="warn"><strong>No Status column found,</strong> so every row in this file will be published. <label style="display:block;margin-top:8px;font-weight:700"><input type="checkbox" id="allok"> I confirm every row in this file is approved for the wall.</label></div>':''}
+  ${res.skipped.incomplete?'<div class="warn">Some approved rows were skipped because the category, title or message was empty or not recognised.</div>':''}
+  ${miss.length?`<div class="warn"><strong>Photos still needed</strong> (these memories will show without a photo until you add them): ${miss.map(esc).join(', ')}</div>`:''}
+  ${bad.length?`<div class="warn">These photos could not be read (try JPG or PNG): ${bad.map(esc).join(', ')}</div>`:''}
+  ${size>20?'<div class="warn">The page is getting large. Consider using fewer or smaller photos.</div>':''}`;
+  btn.disabled=!!res.noStatus;$('#adlnote').hidden=true}
+async function loadX(f){A.fname=f.name;$('#amsg').innerHTML='';try{const buf=await f.arrayBuffer();A.grid=/\.csv$/i.test(f.name)?readCsv(new TextDecoder().decode(buf)):await readXlsx(buf);await prepare()}catch(e){A.grid=null;$('#amsg').innerHTML=`<div class="err">${esc(e.message||'That file could not be read.')} If it keeps failing, in Excel choose Save As → CSV UTF-8 and use that file.</div>`}}
+$('#asum').addEventListener('change',e=>{if(e.target.id==='allok')$('#adl').disabled=!e.target.checked});
+function wire(drop,inp,fn,multi){drop.onclick=()=>inp.click();drop.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inp.click()}};inp.onchange=()=>{if(inp.files.length)fn([...inp.files])};drop.ondragover=e=>{e.preventDefault();drop.classList.add('over')};drop.ondragleave=()=>drop.classList.remove('over');drop.ondrop=e=>{e.preventDefault();drop.classList.remove('over');if(e.dataTransfer.files.length)fn([...e.dataTransfer.files])}}
+wire($('#dropX'),$('#fileX'),fs=>loadX(fs[0]));
+wire($('#dropP'),$('#fileP'),fs=>{fs.filter(f=>/^image\//.test(f.type)||/\.(jpe?g|png|gif|webp|bmp)$/i.test(f.name)).forEach(f=>{A.photos=A.photos.filter(x=>x.name!==f.name);A.photos.push({name:f.name,file:f})});$('#dropP').firstChild.textContent=A.photos.length+' photo(s) selected. Drop or click to add more. ';prepare()});
+function buildHtml(){
+  const items=A.items||(D0.items||[]);const cfg={formUrl:$('#afu').value.trim(),openAt:$('#ad1').value||CFG.openAt,closeAt:$('#ad2').value||CFG.closeAt,unwrappedAt:$('#ad3').value||CFG.unwrappedAt,showSamples:A.items?false:!!CFG.showSamples};
+  const open='<scr'+'ipt id="wall-data" type="application/json">',i=SRC.indexOf(open);if(i<0){$('#amsg').innerHTML='<div class="err">This page could not rebuild itself in this browser.</div>';return null}
+  const st=i+open.length,en=SRC.indexOf('</scr'+'ipt>',st);return{html:SRC.slice(0,st)+'\n'+js({config:cfg,items})+'\n'+SRC.slice(en),cfg,n:items.length}}
+$('#adl').onclick=()=>{const r=buildHtml();if(!r)return;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r.html],{type:'text/html'}));a.download='index.html';document.body.appendChild(a);a.click();a.remove();
+  $('#amsg').scrollIntoView({block:'center'});$('#amsg').innerHTML=`<div class="note"><strong>Downloaded.</strong> Look in your Downloads folder for <strong>index.html</strong> (the browser may name it <em>index (1).html</em>). It contains ${r.n} memories and the Forms link ${r.cfg.formUrl?'<em>'+esc(r.cfg.formUrl)+'</em>':'(none set)'}.<br><strong>This page you are looking at is still the old copy.</strong> Open the downloaded file to see the change, or use the preview button below. Then upload the downloaded file to SharePoint over the old one.</div>`};
+$('#apv').onclick=()=>{const r=buildHtml();if(!r)return;const u=URL.createObjectURL(new Blob([r.html],{type:'text/html'}));const w=window.open(u,'_blank');if(!w)$('#amsg').innerHTML='<div class="warn">Your browser blocked the preview window. Allow pop-ups for this page, or use the download button and open the downloaded file.</div>'};
+['#afu','#ad1','#ad2','#ad3'].forEach(x=>$(x).addEventListener('input',()=>{}));
+})();
+</script></body></html>
