@@ -59,7 +59,9 @@ svg.i{width:22px;height:22px;flex:none}
 .card{break-inside:avoid;margin:0 0 16px;background:var(--c);color:#2a0a57;padding:16px;position:relative;box-shadow:0 6px 16px rgba(0,0,0,.12)}
 .chip{display:inline-flex;align-items:center;gap:6px;background:rgba(0,0,0,.1);padding:3px 11px 3px 8px;font-size:.78rem;font-weight:700;border-radius:99px}
 .card h3{font-size:1.15rem;margin:.55em 0 .3em}
-.card .msg{margin:.2em 0 .6em;white-space:pre-wrap;overflow-wrap:anywhere}
+.card .msg{margin:.2em 0 .6em;white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:9;overflow:hidden}
+.card .more{font-weight:700;font-size:.82rem;text-decoration:underline;margin:-.2em 0 .6em}
+dialog .card .msg{display:block;overflow:visible}dialog .card .more{display:none}
 .card .to{font-weight:700;font-size:.9rem;margin:0}
 .card img.ph{width:100%;display:block;margin:.3em 0 .6em;max-height:340px;object-fit:cover;background:rgba(0,0,0,.08)}
 .card .by{font-weight:700;font-size:.88rem}.card .meta{font-size:.78rem;opacity:.8}
@@ -85,6 +87,13 @@ svg.i{width:22px;height:22px;flex:none}
 .fig img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.fig div{padding:10px 12px;font-size:.88rem}.fig b{display:block}
 .letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}.letters .card{margin:0}
 dialog{border:0;padding:0;max-width:min(640px,94vw);width:100%}
+.card[data-id]{cursor:pointer}.card[data-id]:hover{box-shadow:0 10px 24px rgba(0,0,0,.28)}
+dialog .card{cursor:default;box-shadow:none;margin:0}dialog .card:hover{box-shadow:none}
+dialog.view{max-width:min(900px,96vw)}dialog.view .card img.ph{max-height:70vh;object-fit:contain;background:#111}
+.vbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 44px 12px 0}.vn{color:var(--mid);font-size:.9rem;margin-right:6px}
+dialog.view.max{max-width:none;width:100vw;height:100vh;max-height:100vh;margin:0;border-radius:0}
+dialog.view.max .db{min-height:100%;padding:28px}dialog.view.max .card{max-width:1100px;margin:0 auto;font-size:1.25rem;padding:28px}
+dialog.view.max .card img.ph{max-height:72vh}dialog.view.max .card h3{font-size:1.9rem}
 dialog::backdrop{background:rgba(0,0,0,.75)}
 .db{padding:26px;position:relative}.dx{position:absolute;right:6px;top:4px;background:none;border:0;font-size:2rem;cursor:pointer;min-width:44px;min-height:44px}
 footer{background:var(--black);color:#fff;text-align:center;padding:40px 0}
@@ -143,7 +152,7 @@ footer p{margin:.3em 0;color:#ccc}
 
 <section class="blk alt" id="spot"><div class="wrap"><div class="bar" style="justify-content:space-between;margin:0"><h2 style="margin:0">Memory Spotlight</h2><div><button class="btn dark sm" id="spPrev" aria-label="Previous spotlight memory">‹ Previous</button> <button class="btn dark sm" id="spNext" aria-label="Next spotlight memory">Next ›</button></div></div><p class="lead">A rotating mix from different categories, DUs and locations.</p><div id="spBox" style="max-width:560px" aria-live="polite"></div><div id="motd"></div></div></section>
 
-<section class="blk" id="wall"><div class="wrap"><h2>The Memory &amp; Gratitude Wall</h2><p class="lead">Every card is a moment a colleague chose to share.</p>
+<section class="blk" id="wall"><div class="wrap"><h2>The Memory &amp; Gratitude Wall</h2><p class="lead">Every card is a moment a colleague chose to share. Click a card to open it larger.</p>
  <div class="bar" role="search"><label class="sr" for="q">Search memories, colleagues or teams</label><input id="q" class="fld" type="search" placeholder="Search memories, colleagues, teams…" style="flex:1;min-width:200px">
   <button class="pill" data-m="all" aria-pressed="true">All Memories</button><button class="pill" data-m="latest" aria-pressed="false">Latest</button><button class="pill" data-m="photo" aria-pressed="false">Photo Memories</button></div>
  <div class="bar"><label class="sr" for="fc">Category</label><select id="fc" class="fld"></select><label class="sr" for="fd">Delivery Unit</label><select id="fd" class="fld"></select><label class="sr" for="fl">Location</label><select id="fl" class="fld"></select><button class="pill" id="clr">Clear filters</button><span id="cnt" aria-live="polite" style="color:var(--mid)"></span></div>
@@ -221,8 +230,8 @@ const nm=r=>r.anon?'Anonymous':(r.name||'A colleague');
 harmonise(ALL,'du',DUA);harmonise(ALL,'loc',LOCA);
 
 function card(r){const c=cat(r.cat),ph=photo(r.photo);
- const inner=`<span class="chip">${icon(c.icon)}${esc(c.name)}</span>${r.sample?'<span class="smp">SAMPLE</span>':''}<h3>${esc(r.title)}</h3>${r.to?`<p class="to">For: ${esc(r.to)}</p>`:''}<p class="msg">${esc(r.msg)}</p>${ph?`<img class="ph" src="${esc(ph)}" alt="${esc(r.alt||'Photo shared with “'+r.title+'”')}" loading="lazy">`:''}<div class="byline"><span class="av${r.anon?' an':''}" aria-hidden="true">${r.anon?icon('star'):esc(initials(r.name))}</span><div><span class="by">${esc(nm(r))}</span><div class="tags">${r.anon?'':(r.du?`<span class="tg du" title="Delivery Unit">${esc(r.du)}</span>`:'')+(r.loc?`<span class="tg lc" title="Location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>${esc(r.loc)}</span>`:'')}${r.date?`<span class="tg dt">${fmt(r.date)}</span>`:''}</div></div></div>`;
- return r.cat==='next'?`<article class="card letter" style="--c:${c.color}"><span class="stamp" aria-hidden="true">${icon('star')}</span>${inner}</article>`:`<article class="card" style="--c:${c.color}">${inner}</article>`}
+ const inner=`<span class="chip">${icon(c.icon)}${esc(c.name)}</span>${r.sample?'<span class="smp">SAMPLE</span>':''}<h3>${esc(r.title)}</h3>${r.to?`<p class="to">For: ${esc(r.to)}</p>`:''}<p class="msg">${esc(r.msg)}</p>${String(r.msg).length>380?'<p class="more">Read more ›</p>':''}${ph?`<img class="ph" src="${esc(ph)}" alt="${esc(r.alt||'Photo shared with “'+r.title+'”')}" loading="lazy">`:''}<div class="byline"><span class="av${r.anon?' an':''}" aria-hidden="true">${r.anon?icon('star'):esc(initials(r.name))}</span><div><span class="by">${esc(nm(r))}</span><div class="tags">${r.anon?'':(r.du?`<span class="tg du" title="Delivery Unit">${esc(r.du)}</span>`:'')+(r.loc?`<span class="tg lc" title="Location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>${esc(r.loc)}</span>`:'')}${r.date?`<span class="tg dt">${fmt(r.date)}</span>`:''}</div></div></div>`;
+ return r.cat==='next'?`<article class="card letter" data-id="${esc(r.id)}" tabindex="0" role="button" aria-label="Open memory: ${esc(r.title)}" style="--c:${c.color}"><span class="stamp" aria-hidden="true">${icon('star')}</span>${inner}</article>`:`<article class="card" data-id="${esc(r.id)}" tabindex="0" role="button" aria-label="Open memory: ${esc(r.title)}" style="--c:${c.color}">${inner}</article>`}
 const empty=(t,s)=>`<div class="empty"><b>${t}</b>${s}</div>`;
 
 /* header, banner, stats */
@@ -267,7 +276,7 @@ renderWall();
 /* pictures, locations, letters */
 const pics=ALL.filter(r=>photo(r.photo));
 $('#galBox').innerHTML=pics.length?`<div class="gal">${pics.map(r=>`<button class="fig" style="--c:${cat(r.cat).color}" data-id="${esc(r.id)}"><img src="${esc(photo(r.photo))}" alt="${esc(r.alt||r.title)}" loading="lazy"><div><b>${esc(r.title)}</b>${esc(nm(r))}</div></button>`).join('')}</div>`:empty('No photographs yet','Photos appear here once they are approved.');
-$('#galBox').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(!b)return;const r=ALL.find(x=>x.id===b.dataset.id);if(r)openDlg(card(r))});
+$('#galBox').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openViewer(pics,b.dataset.id)});
 const L=uniq('loc');
 $('#locBox').innerHTML=L.length?L.map(l=>`<button class="pill" data-l="${esc(l)}">${esc(l)} (${ALL.filter(r=>!r.anon&&low(r.loc)===low(l)).length})</button>`).join(''):empty('No locations yet','Locations appear as colleagues share where they work.');
 $('#locBox').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;F.loc=b.dataset.l;$('#fl').value=F.loc;limit=24;renderWall();$('#wall').scrollIntoView()});
@@ -278,7 +287,8 @@ const lets=ALL.filter(r=>r.cat==='next');
 $('#letBox').innerHTML=lets.length?`<div class="letters">${lets.slice(0,12).map(card).join('')}</div>`:empty('No letters yet','Wishes for 2027 will appear here as postcards.');
 
 /* dialog + surprise */
-const dlg=$('#dlg');function openDlg(h){$('#dbody').innerHTML=h;if(!dlg.open)dlg.showModal()}
+const dlg=$('#dlg');const V={list:[],i:0,max:false,on:false};
+function openDlg(h){V.on=false;dlg.className='';$('#dbody').innerHTML=h;if(!dlg.open)dlg.showModal()}
 $('#dx').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 function surprise(){if(!ALL.length){openDlg(empty('Nothing to discover yet','Check back soon.'));return}const r=ALL[Math.floor(Math.random()*ALL.length)];openDlg(`<h2>Surprise!</h2>${card(r)}<button class="btn" id="again">Another one</button>`);$('#again').onclick=surprise}
 $('#nSurprise').onclick=surprise;
@@ -299,6 +309,23 @@ $('#nPresent').onclick=startP;
 $('#present').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const a=b.dataset.p;if(a==='prev')go(-1);else if(a==='next')go(1);else if(a==='play'){P.play=!P.play;paintP();tick()}else if(a==='exit')stopP();else if(a==='fs'){const el=$('#present');if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{})}});
 document.addEventListener('keydown',e=>{if($('#present').hidden)return;if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key===' '&&!/BUTTON/.test(e.target.tagName)){e.preventDefault();P.play=!P.play;paintP();tick()}else if(e.key==='Escape')stopP()});
 
+
+/* ---------- memory viewer (pop-up with maximize) ---------- */
+function viewerHTML(){const r=V.list[V.i],n=V.list.length;return `<div class="vbar"><span class="vn" aria-live="polite">${V.i+1} / ${n}</span>${n>1?'<button class="btn dark sm" data-v="prev" aria-label="Previous memory">‹ Prev</button><button class="btn dark sm" data-v="next" aria-label="Next memory">Next ›</button>':''}<button class="btn sm" data-v="max" aria-pressed="${V.max}">${V.max?'Restore size':'Maximize'}</button>${document.fullscreenEnabled?'<button class="btn dark sm" data-v="fs">Full screen</button>':''}</div>${card(r)}`}
+function paintViewer(){$('#dbody').innerHTML=viewerHTML();dlg.className='view'+(V.max?' max':'');const c=$('#dbody .card');if(c){c.removeAttribute('tabindex');c.removeAttribute('role');c.removeAttribute('aria-label')}}
+function openViewer(list,id){if(!list||!list.length)return;V.list=list;V.i=Math.max(0,list.findIndex(x=>x.id===id));V.on=true;V.max=false;paintViewer();if(!dlg.open)dlg.showModal()}
+function vgo(d){if(!V.on)return;V.i=(V.i+d+V.list.length)%V.list.length;paintViewer()}
+dlg.addEventListener('close',()=>{V.on=false;V.max=false;dlg.className='';if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})});
+function ctxList(c){if(c.closest('#gridBox'))return filtered();if(c.closest('#letBox'))return lets;if(c.closest('#spBox'))return spot;if(c.closest('#motd'))return md?[md]:[];return ALL}
+function openFromCard(c){const id=c.dataset.id,l=ctxList(c);openViewer(l.some(x=>x.id===id)?l:ALL,id)}
+document.addEventListener('click',e=>{
+  const v=e.target.closest('[data-v]');
+  if(v&&dlg.contains(v)){const a=v.dataset.v;if(a==='prev')vgo(-1);else if(a==='next')vgo(1);else if(a==='max'){V.max=!V.max;paintViewer()}else if(a==='fs'){if(document.fullscreenElement)document.exitFullscreen();else dlg.requestFullscreen().catch(()=>{V.max=true;paintViewer()})}return}
+  const c=e.target.closest('.card[data-id]');if(!c||c.closest('dialog')||c.closest('#present'))return;
+  if(e.target.closest('a,button,select,input'))return;if(String(getSelection()).length)return;openFromCard(c)});
+document.addEventListener('keydown',e=>{
+  if(V.on&&dlg.open){if(e.key==='ArrowRight'){vgo(1)}else if(e.key==='ArrowLeft'){vgo(-1)}return}
+  const c=e.target.closest&&e.target.closest('.card[data-id]');if(c&&(e.key==='Enter'||e.key===' ')&&!c.closest('dialog')&&!c.closest('#present')){e.preventDefault();openFromCard(c)}});
 /* ---------- admin: rebuild this page with new data ---------- */
 function foundHTML(){const c=f=>{const m={};(D0.items||[]).forEach(r=>{if(r.anon||!r[f])return;const v=String(r[f]).replace(/\s+/g,' ').trim();m[v]=(m[v]||0)+1});return Object.entries(m).sort((a,b)=>a[0].localeCompare(b[0])).map(([k,n])=>esc(k)+' ('+n+')').join(' · ')||'none yet'};
  return `<div class="note"><strong>Currently on the wall:</strong><br>Delivery Units: ${c('du')}<br>Locations: ${c('loc')}<br><span class="fine">Use the boxes above to merge spellings. Names shown as “Last, First” are shown as “First Last” automatically.</span></div>`}
@@ -332,7 +359,7 @@ function convert(grid){const hdr=(grid[0]||[]).map(h=>low(h)),find=(...k)=>hdr.f
  const res={items:[],pn:{},photoHdr:C.photo>=0?String((grid[0]||[])[C.photo]||''):'',photoRows:0,permDropped:[],sampleCell:'',permHdr:C.perm>=0,skipped:{status:0,incomplete:0},missing:['cat','title','msg'].filter(k=>C[k]<0),noStatus:C.status<0,rows:Math.max(0,grid.length-1)};if(res.missing.length)return res;
  const used=new Set();grid.slice(1).forEach((r,ri)=>{if(!r||!r.some(x=>String(x||'').trim()))return;const g=i=>i>=0?String(r[i]??'').trim():'';
   if(!res.noStatus&&low(g(C.status))!=='approved'){res.skipped.status++;return}
-  const cl=low(g(C.cat)),cat=(CATMAP.find(([k])=>cl.includes(k))||[])[1],title=clean(g(C.title),60),msg=clean(g(C.msg),500);if(!cat||!title||!msg){res.skipped.incomplete++;return}
+  const cl=low(g(C.cat)),cat=(CATMAP.find(([k])=>cl.includes(k))||[])[1],title=clean(g(C.title),120),msg=clean(g(C.msg),1500);if(!cat||!title||!msg){res.skipped.incomplete++;return}
   const anon=low(g(C.anon)).startsWith('yes');let id='f'+(g(C.id)||ri+2);while(used.has(id))id+='x';used.add(id);
   const it={id,cat,title,msg,date:iso(g(C.time))};if(anon)it.anon=true;else{it.name=clean(g(C.name),80);it.du=clean(g(C.du),60);it.loc=clean(g(C.loc),60)}
   if(cat==='diff'&&g(C.to))it.to=clean(g(C.to),80);
